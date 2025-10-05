@@ -21,7 +21,7 @@ Visitors can reach out via the contact form, and their messages are automaticall
 | **Backend / API** | Next.js API Routes |
 | **Automation** | Zapier (webhook integration for email confirmation) |
 | **Deployment** | Vercel |
-| **Version Control** | Git + GitHub |
+| **Version Control** | Git + GitHub |   
 
 ---
 
@@ -127,11 +127,11 @@ Test, publish, and watch it run automatically 🎉
 
 👨‍💻 Author
 
-👤 Siddhant (SIDD)
+👤 Siddhant Mohan Jha (SIDD)
 💼 Frontend Developer | Automation Enthusiast
 📧 your-siddmj07@gmail.com
 
-🌐 https://your-portfolio.vercel.app
+🌐 https://sidd-portfolio-2-0.vercel.app/
 
 🏁 License
 
